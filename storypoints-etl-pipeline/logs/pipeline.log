@@ -1,0 +1,13 @@
+2026-02-13 02:19:51,051 - WARNING - No project ID could be determined. Consider running `gcloud config set project` or setting the GOOGLE_CLOUD_PROJECT environment variable
+2026-02-13 02:34:37,569 - INFO - Processed clickstream chunk with 50000 records
+2026-02-13 02:34:43,279 - INFO - Processed clickstream chunk with 50000 records
+2026-02-13 02:34:50,481 - INFO - Processed clickstream chunk with 50000 records
+2026-02-13 02:34:58,852 - INFO - Processed clickstream chunk with 50000 records
+2026-02-13 02:35:08,881 - INFO - Processed transactions chunk with 50000 records
+2026-02-13 02:35:18,706 - INFO - Processed transactions chunk with 50000 records
+2026-02-13 11:46:07,907 - INFO - Processed clickstream chunk with 50000 records
+2026-02-13 11:46:15,277 - INFO - Processed clickstream chunk with 50000 records
+2026-02-13 11:46:26,131 - INFO - Processed clickstream chunk with 50000 records
+2026-02-13 11:46:32,478 - INFO - Processed clickstream chunk with 50000 records
+2026-02-13 11:46:41,598 - INFO - Processed transactions chunk with 50000 records
+2026-02-13 11:46:50,502 - INFO - Processed transactions chunk with 50000 records
